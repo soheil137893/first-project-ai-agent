@@ -1,8 +1,8 @@
-# 🤖 Intelligent Programming Tutor
+# Intelligent Programming Tutor
 
 An advanced AI-powered educational assistant built with LangChain, LangGraph, and Streamlit. This project serves as a smart programming tutor that adjusts its responses based on the student's learning level.
 
-## ✨ Features
+## Features
 - **Code & Quiz Generator:** Generates educational code snippets and multiple-choice quizzes.
 - **Learning Roadmap:** Creates step-by-step learning paths for students.
 - **GitHub Reviewer:** Analyzes GitHub repositories and provides constructive feedback.
@@ -10,6 +10,9 @@ An advanced AI-powered educational assistant built with LangChain, LangGraph, an
 - **YouTube Integration:** Finds relevant video tutorials.
 - **Cyber-Tech UI:** A custom, highly responsive, and dynamic user interface.
 - **Smart Memory:** Implements Conversation Window Memory to save token costs.
+- **steam price:** asking any game in steam web or steam app
+- **dollar price:** asking dollar price
+- **giftkart** asking any gift kart and agent search by gifkart.ir
 
 ## 🚀 How to Run
 1. Clone this repository.
